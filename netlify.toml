@@ -3,6 +3,12 @@
 [build]
   publish = "."
 
+[[redirects]]
+  from = "/*"
+  to = "https://www.radiologycheck.com/en/our-specialists/charimo"
+  status = 301
+  force = true
+
 # Enable Netlify Identity for CMS login
 [[redirects]]
   from = "/admin"
